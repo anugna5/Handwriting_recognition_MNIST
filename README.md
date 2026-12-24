@@ -15,7 +15,7 @@ MNIST handwritten digit recognition using Dense and CNN models.
 CNN is better than Dense by 0.0135 (1.35%).
 
 ## Accuracy and Loss Plots
-![Accuracy and Loss Plots] (plot.png)
+![Accuracy and Loss Plots](TempDragFile_20261224_233121.png)
 
 ## Extra: My Own Digits
 Tested the CNN model on my own 30 handwritten digit images.
